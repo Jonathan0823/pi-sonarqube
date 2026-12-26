@@ -45,7 +45,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "author": "Jonathan0823",
+  "author": "Eguin Jonathan (https://eguinjonathan.com)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Jonathan0823/pi-sonarqube.git"
